@@ -1,0 +1,25 @@
+{
+  "clauses": [
+    {
+      "boundary_cases": "A one dimensional factor makes its singleton cut factorable with every minor zero, as required.",
+      "clause": "pureGenuineEntanglementCutMinors",
+      "conclusion": "Absence of a factorization on every proper nonempty cut is equivalent to a nonzero minor on each such cut.",
+      "definitions": "The merged basis takes the specified coordinates on one side and the complementary coordinates on the other.",
+      "dependencies": "If all minors vanish, dividing the pivot column times the pivot row by the nonzero pivot recovers every entry. Outer products have vanishing minors.",
+      "hypotheses": "Positive dimensions and norm one permit a nonzero pivot on every flattening.",
+      "nonvacuity": "Two qubits with equal amplitudes on the two diagonal entries and zero elsewhere give a nonzero minor.",
+      "quantifiers": "All normalized complex coefficient tensors on at least two parties are quantified.",
+      "scope_and_credit": "The introduction gives the factorization definition. The cut minor equivalence is correctly credited as an independent matrix argument.",
+      "verdict": "matches"
+    }
+  ],
+  "disposition": "supported",
+  "omitted_source_clauses": [],
+  "proposal_digest": "9b8cb66f4682b3f0df9328b5243895256244097f9fea77e3e98507b9de23970b",
+  "repository": "lean4human/L4H-20261222-020824-A781-PureGenuineEntanglementCutMinors",
+  "reviewer_operation": "site-review-XRqVYz0iLtNWkH9TmiqfkxHyBdvHg6PD-dLHadhX_rM",
+  "schema": "mathesis.paper-target-audit.v1",
+  "source_completeness_argument": "All normalized complex coefficient tensors on at least two parties are quantified. The merged basis takes the specified coordinates on one side and the complementary coordinates on the other. Positive dimensions and norm one permit a nonzero pivot on every flattening. Absence of a factorization on every proper nonempty cut is equivalent to a nonzero minor on each such cut.",
+  "source_digest": "9c1c8a61ee0607b032c638e534d23274674d886aab1bf8aa8a87dd7d4bb25893",
+  "target_id": "proposition"
+}
