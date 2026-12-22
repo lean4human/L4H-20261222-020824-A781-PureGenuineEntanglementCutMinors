@@ -12,21 +12,6 @@
   "targets": {
     "proposition": {
       "kind": "written-result",
-      "state": "preparing",
-      "target_digest": "e936879e645430b1eb05eceb146b77ab433a0cc12327dc5b8e01db886139cb0c",
-      "source": {
-        "revision": "daa7a92ff51c6b882c01f5833d04ccee36601277",
-        "path": "README.md",
-        "sha256": "9c1c8a61ee0607b032c638e534d23274674d886aab1bf8aa8a87dd7d4bb25893",
-        "authors": [
-          "Xue Yang",
-          "Yun-Tong Xu",
-          "Shao-Ming Fei",
-          "Ming-Xing Luo"
-        ],
-        "locator": "Page 1, Section I, paragraph beginning An n-partite pure state",
-        "prior_credit": "Yang, Xu, Fei and Luo restate the established pure-state definition in the introduction. The minor criterion is the independent elementary rank-one characterization used for formalization."
-      },
       "reading": {
         "en": {
           "statement": "A normalized finite multipartite pure state with at least two parties is genuinely multipartite entangled exactly when each nonempty proper bipartition has a nonzero two-by-two minor in its coefficient matrix.",
@@ -38,7 +23,46 @@
           "title": "纯态真正多体纠缠的二分子式刻画",
           "value": "对原文确定的有限维数学陈述作精确形式化与独立核验，并明确其适用范围。"
         }
-      }
+      },
+      "review": {
+        "boundary_cases": "The finite local dimensions may equal one, and arbitrary zero coefficients are allowed.",
+        "correspondence": {
+          "conclusion": "A normalized finite multipartite pure state with at least two parties is genuinely multipartite entangled exactly when each nonempty proper bipartition has a nonzero two-by-two minor in its coefficient matrix.",
+          "correspondence": "The supplied predicate pureGenuineMultipartite is definitionally nonfactorization for every nonempty proper cut. A nonzero coefficient exists by normalization. Vanishing of all two-by-two minors then permits explicit factorization using that coefficient as pivot. Conversely, any factorization has every minor zero.",
+          "definitions": "Every local dimension is positive and the complex coefficient vector has squared norm one. For each nonempty proper subset of parties, regard the coefficients as a matrix with its row and column basis indexed by the two factors. Factorization means that this matrix is the product of a column and a row.",
+          "hypotheses": "Every local dimension is positive and the complex coefficient vector has squared norm one. For each nonempty proper subset of parties, regard the coefficients as a matrix with its row and column basis indexed by the two factors. Factorization means that this matrix is the product of a column and a row.",
+          "reviewer": "site-review-XRqVYz0iLtNWkH9TmiqfkxHyBdvHg6PD-dLHadhX_rM",
+          "scope": "Page 1, Section I, paragraph beginning An n-partite pure state",
+          "source_statement": "A normalized finite multipartite pure state with at least two parties is genuinely multipartite entangled exactly when each nonempty proper bipartition has a nonzero two-by-two minor in its coefficient matrix."
+        },
+        "dependencies": "Finite-dimensional complex vectors, finite sums, real logarithms and positive semidefinite matrices in Mathlib, as applicable.",
+        "domains": "Every local dimension is positive and the complex coefficient vector has squared norm one. For each nonempty proper subset of parties, regard the coefficients as a matrix with its row and column basis indexed by the two factors. Factorization means that this matrix is the product of a column and a row.",
+        "evidence": {
+          "audit_sha256": "82381ed01825e8662079049980d3cf7eb2b1a5c622a4332f4f3577122e4a8a04",
+          "owner_pull_request": 1,
+          "proposal_sha256": "9b8cb66f4682b3f0df9328b5243895256244097f9fea77e3e98507b9de23970b"
+        },
+        "nonvacuity": "Normalized product vectors are admissible and fail the predicate. Multipartite GHZ vectors with at least two qubit parties satisfy it.",
+        "preparer": "site-publication-daa7a92ff51c6b882c01f5833d04ccee36601277",
+        "reviewer": "site-review-XRqVYz0iLtNWkH9TmiqfkxHyBdvHg6PD-dLHadhX_rM",
+        "source_sha256": "9c1c8a61ee0607b032c638e534d23274674d886aab1bf8aa8a87dd7d4bb25893",
+        "target_digest": "e936879e645430b1eb05eceb146b77ab433a0cc12327dc5b8e01db886139cb0c"
+      },
+      "source": {
+        "authors": [
+          "Xue Yang",
+          "Yun-Tong Xu",
+          "Shao-Ming Fei",
+          "Ming-Xing Luo"
+        ],
+        "locator": "Page 1, Section I, paragraph beginning An n-partite pure state",
+        "path": "README.md",
+        "prior_credit": "Yang, Xu, Fei and Luo restate the established pure-state definition in the introduction. The minor criterion is the independent elementary rank-one characterization used for formalization.",
+        "revision": "daa7a92ff51c6b882c01f5833d04ccee36601277",
+        "sha256": "9c1c8a61ee0607b032c638e534d23274674d886aab1bf8aa8a87dd7d4bb25893"
+      },
+      "state": "ready",
+      "target_digest": "e936879e645430b1eb05eceb146b77ab433a0cc12327dc5b8e01db886139cb0c"
     }
   }
 }
